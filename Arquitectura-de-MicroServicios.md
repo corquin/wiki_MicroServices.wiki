@@ -3,4 +3,5 @@ Está ligado al concepto de SOA Service Oriented Architecture puede ser un segme
 
 Este tipo de arquitectura brinda una forma de utilizar servicios web para modelar un sistema software de un gran tamaño, los componentes informáticos se distribuyen en diferentes servidores remotos que ofrecen diferentes servicios a los clientes, esta comunicación entre un servicio y cliente sigue un protocolo de comunicación especifico, un cliente envía una petición a un servicio web a través de internet, después de recibir la petición el servicio lee la información donde se realizan procesos y envía la después al cliente (Jiang et al., 2017).
 
-<img src="C:\Users\tage\Desktop\arquitecturaMS.png" alt="arqui" height="300" width="400"/>
+<a href="https://ibb.co/eACyxq"><img src="https://preview.ibb.co/ddbQcq/arquitectura-MS.png" alt="arquitectura-MS" width=500 height=400></a>
+<p>Figura 1. Arquitectura de microservicios. Fuente: (Susan J. Fowler, 2016)</p>
