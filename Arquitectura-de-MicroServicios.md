@@ -2,3 +2,5 @@
 Está ligado al concepto de SOA Service Oriented Architecture puede ser un segmento de código, programa o un software que brinde cierta funcionalidad a componentes del sistema, esta puede interactuar directamente con la base de datos o indirectamente a través de otro servicio, los clientes pueden consumir los servicios directamente, donde un cliente puede ser una aplicación de escritorio, una aplicación móvil o cualquier otro tipo de aplicación (Aroraa, G., Kale, L. and Manish, 2017).
 
 Este tipo de arquitectura brinda una forma de utilizar servicios web para modelar un sistema software de un gran tamaño, los componentes informáticos se distribuyen en diferentes servidores remotos que ofrecen diferentes servicios a los clientes, esta comunicación entre un servicio y cliente sigue un protocolo de comunicación especifico, un cliente envía una petición a un servicio web a través de internet, después de recibir la petición el servicio lee la información donde se realizan procesos y envía la después al cliente (Jiang et al., 2017).
+
+<img src="C:\Users\tage\Desktop\arquitecturaMS.png" alt="arqui" height="300" width="400"/>
