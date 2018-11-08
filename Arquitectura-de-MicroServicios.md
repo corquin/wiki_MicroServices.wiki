@@ -5,3 +5,8 @@ Este tipo de arquitectura brinda una forma de utilizar servicios web para modela
 
 <a href="https://ibb.co/eACyxq"><img src="https://preview.ibb.co/ddbQcq/arquitectura-MS.png" alt="arquitectura-MS" width=500 height=400></a>
 <p>Figura 1. Arquitectura de microservicios. Fuente: (Susan J. Fowler, 2016)</p>
+
+La arquitectura de microservicios, según (Nacer, Djebari, Slimani, & Aissani, 2017), garantiza la escalabilidad, fiabilidad y mantenimiento. Los microservicios son completamente auto dirigidos e independientes. Varias investigaciones argumentan que las diferencias con respecto a la arquitectura SOA no se refieren al estilo de arquitectura, sino solo a su implementación. 
+
+Un detalle importante que propone (Piccialli, Benedusi, & Amato, 2016), es que, los microservicios prefieren dejar que cada microservicio administre su propia base de datos, y una opción para respaldar este principio es utilizar contenedores de bases de datos de múltiples usuarios. Todas las bases de datos de comparten los mismos recursos del sistema como memoria y núcleos de CPU. Sin embargo, cada base de datos de inquilinos está completamente aislada con sus propios usuarios de bases de datos, catálogo, repositorio, persistencia (archivos de datos y archivos de registro) y servicios de bases de datos.  
+ 
