@@ -24,3 +24,5 @@ Al momento que se requiera realizar una tarea es habitual que se impliquen a var
 > En el caso de la _orquestación,_ al terminar la compra se llamaría al servicio de emisión de pedidos, al responder, se llamaría al servicio de facturas y cuando este termine, se llamaría al de actualización de usuarios.
 
 > En el caso de la _coreografía,_ los servicios de pedidos, facturas y actualización de usuarios están suscritos a un canal de compras. Al terminar la compra se dejaría un mensaje en este canal que sería recibido por todos los servicios suscritos.
+
+
