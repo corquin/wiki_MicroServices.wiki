@@ -95,4 +95,6 @@ public Contact updateOrSave(@RequestBody Contact contact){
 >2. Creamos un método REST que mediante una petición HTTP POST en la url http://localhost:8080/contact. Fíjate en la anotación @RequestBody antes de la variable “contact”. Esta anotación indica que la variable debe ser creada con los valores que lleguen en el cuerpo de la petición HTTP, para lo cual usaremos una estructura JSON
 >3. Invocamos lógica de negocio contenida en nuestra clase ContactService
 
-Para hacer la petición POST podemos utilizar herramientas como SoapUI o Postman. En la siguiente imagen se muestra una petición utilizando Postman (3, en la parte superior) y la respuesta del servicio (4, en la parte inferior):
+Para hacer la petición POST podemos utilizar herramientas como SoapUI o Postman. En la siguiente imagen se muestra una petición utilizando Postman (1, en la parte superior) y la respuesta del servicio (2, en la parte inferior):
+
+<img src="https://preview.ibb.co/gADEh0/4.png" alt="4" border="0">
